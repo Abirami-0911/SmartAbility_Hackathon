@@ -20,7 +20,7 @@ IMG_SIZE = (224, 224)
 # ----------------------------
 # Image to test
 # ----------------------------
-IMAGE_PATH = "test_mixed.png"   # Change this
+IMAGE_PATH = "test_con.png"   # Change this
 
 # ----------------------------
 # Load image
